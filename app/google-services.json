@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "702506811122",
+    "project_id": "luxevista-resort-f5a61",
+    "storage_bucket": "luxevista-resort-f5a61.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:702506811122:android:e258c606b3d377a73ada6b",
+        "android_client_info": {
+          "package_name": "com.example.luxevistaresort"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRuphTcUe0sYxFPclyXTgZFbLgxhFO9Ig"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

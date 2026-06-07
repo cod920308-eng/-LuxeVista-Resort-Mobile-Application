@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Backgrounds -->
+    <color name="black_primary">#0A0A0A</color>
+    <color name="black_secondary">#111111</color>
+    <color name="black_card">#1A1A1A</color>
+    <color name="black_surface">#222222</color>
+
+    <!-- Gold Accent -->
+    <color name="gold_primary">#C9A84C</color>
+    <color name="gold_light">#E8C96A</color>
+    <color name="gold_dark">#A07830</color>
+    <color name="gold_subtle">#331A1A1A</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0B0</color>
+    <color name="text_hint">#666666</color>
+    <color name="text_gold">#C9A84C</color>
+
+    <!-- UI Elements -->
+    <color name="divider">#2A2A2A</color>
+    <color name="ripple">#22C9A84C</color>
+    <color name="overlay_dark">#CC000000</color>
+    <color name="overlay_gradient">#00000000</color>
+    <color name="status_bar">#0A0A0A</color>
+    <color name="nav_bar">#111111</color>
+
+    <!-- Status Colors -->
+    <color name="success">#4CAF50</color>
+    <color name="error">#F44336</color>
+    <color name="warning">#FF9800</color>
+
+    <!-- Bottom Nav -->
+    <color name="bottom_nav_bg">#111111</color>
+    <color name="bottom_nav_selected">#C9A84C</color>
+    <color name="bottom_nav_unselected">#555555</color>
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LuxeVista</string>
+
+    <!-- Home Screen -->
+    <string name="welcome_back">Welcome Back</string>
+    <string name="discover_luxury">Discover Luxury</string>
+    <string name="home_subtitle">Your premium beachfront escape awaits</string>
+    <string name="view_all">View All</string>
+    <string name="book_now">Book Now</string>
+    <string name="explore">Explore</string>
+
+    <!-- Section Titles -->
+    <string name="featured_rooms">Featured Rooms</string>
+    <string name="our_services">Our Services</string>
+    <string name="special_offers">Special Offers</string>
+    <string name="nearby_attractions">Nearby Attractions</string>
+    <string name="todays_weather">Today\'s Weather</string>
+
+    <!-- Room Types -->
+    <string name="ocean_suite">Ocean View Suite</string>
+    <string name="deluxe_room">Deluxe Room</string>
+    <string name="presidential_suite">Presidential Suite</string>
+    <string name="garden_villa">Garden Villa</string>
+    <string name="per_night">/ night</string>
+
+    <!-- Services -->
+    <string name="spa">Spa &amp; Wellness</string>
+    <string name="dining">Fine Dining</string>
+    <string name="pool">Poolside Cabana</string>
+    <string name="beach_tour">Beach Tours</string>
+    <string name="concierge">Concierge</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_rooms">Rooms</string>
+    <string name="nav_services">Services</string>
+    <string name="nav_bookings">Bookings</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Misc -->
+    <string name="search_hint">Search rooms, services…</string>
+    <string name="rating">4.9</string>
+    <string name="reviews">2.4k reviews</string>
+    <string name="exclusive_offer">EXCLUSIVE OFFER</string>
+    <string name="limited_time">Limited Time</string>
+</resources>

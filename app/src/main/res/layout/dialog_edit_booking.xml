@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Check-in Date"
+        android:textColor="#888"
+        android:textSize="12sp"
+        android:layout_marginBottom="6dp" />
+
+    <TextView
+        android:id="@+id/et_edit_checkin"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:gravity="center_vertical"
+        android:paddingStart="12dp"
+        android:textSize="15sp"
+        android:background="@drawable/bg_input_field"
+        android:clickable="true"
+        android:focusable="true"
+        android:textColor="@color/text_primary"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Check-out Date"
+        android:textColor="#888"
+        android:textSize="12sp"
+        android:layout_marginBottom="6dp" />
+
+    <TextView
+        android:id="@+id/et_edit_checkout"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:gravity="center_vertical"
+        android:paddingStart="12dp"
+        android:textSize="15sp"
+        android:background="@drawable/bg_input_field"
+        android:clickable="true"
+        android:textColor="@color/text_primary"
+        android:focusable="true" />
+
+</LinearLayout>
